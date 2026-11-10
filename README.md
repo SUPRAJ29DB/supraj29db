@@ -21,6 +21,7 @@ I'm a **B.Tech Computer Science student specializing in Artificial Intelligence 
 | [Image Tampering Detection](https://github.com/SUPRAJ29DB/image_tempering) | Exploring methods to detect manipulated images. |
 | [Satellite Image Analysis](https://github.com/SUPRAJ29DB/SATELLITE_IMAGE_ANALYSIS-USING-MACHINE-LEARNING) | Machine-learning analysis of satellite imagery. |
 | [Spam / Not-Spam Classification](https://github.com/SUPRAJ29DB/spam-notspam-using-machine-learning) | Text classification using machine learning. |
+| [rescue-net](https://github.com/SUPRAJ29DB/rescue-net) | Rescue network project. |
 | [PaySim](https://github.com/SUPRAJ29DB/PaySim) · [Pay-Sim](https://github.com/SUPRAJ29DB/pay-sim) | Fraud-detection and transaction-analysis experiments. |
 
 ### 🛠️ Applications & tools
