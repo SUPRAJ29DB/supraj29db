@@ -58,7 +58,7 @@ I'm a **B.Tech Computer Science student specializing in Artificial Intelligence 
 `Machine Learning` `Deep Learning` `NLP` `LLMs` `Computer Vision` `3D ML` `Data Analysis` `DSA`
 
 **Tools & platforms**  
-`Git` `GitHub` `Docker` `VS Code` `PyCharm` `Raspberry Pi` `Arduino` `ESP32`
+`Git` `GitHub` `Docker` `VS Code` `PyCharm` `Raspberry Pi` 
 
 ## 🌱 Currently exploring
 
